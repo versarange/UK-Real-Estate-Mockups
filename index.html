@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UK Estate Agent Website Concepts | VersaRange Digital</title>
+<meta name="description" content="Explore six fictional UK estate-agent website concepts created by VersaRange Digital.">
+<style>
+:root{--navy:#0b203b;--navy2:#102b4d;--teal:#00bfa8;--ink:#14243a;--muted:#64748b;--bg:#f2f5f8;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+.topline{background:var(--navy);color:#b9c8dc;text-align:center;padding:11px 20px;font-size:11px;letter-spacing:1.5px;font-weight:700}
+header{background:var(--navy);color:white;padding:26px max(24px,calc((100% - 1180px)/2)) 58px}
+.header-row{display:flex;align-items:center;justify-content:space-between;gap:18px}
+.brand{font-weight:800;font-size:20px;letter-spacing:-.7px;color:#fff;text-decoration:none;display:inline-block}
+.brand span{color:var(--teal)}
+.linkedin-cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 15px;border:1px solid rgba(255,255,255,.28);border-radius:7px;color:#fff;text-decoration:none;font-size:12px;font-weight:800;transition:background .2s,border-color .2s}
+.linkedin-cta:hover{background:rgba(255,255,255,.1);border-color:var(--teal)}
+@media(max-width:560px){.header-row{align-items:flex-start}.linkedin-cta{padding:9px 11px;font-size:11px}}
+.hero{max-width:1180px;margin:52px auto 0}.eyebrow{color:var(--teal);font-size:11px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase}
+h1{font-size:clamp(34px,5vw,58px);line-height:1.08;letter-spacing:-1.8px;margin:14px 0 16px;max-width:720px}
+.hero p{color:#c4d0df;line-height:1.7;max-width:610px;margin:0;font-size:15px}
+main{max-width:1180px;margin:0 auto;padding:46px 24px 54px}
+.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:24px}.section-head h2{font-size:26px;letter-spacing:-.6px;margin:0 0 7px;color:var(--navy)}.section-head p{margin:0;color:var(--muted);font-size:14px}
+.pill{background:#def8f4;color:#087e72;border:1px solid #bcefe7;border-radius:99px;padding:9px 13px;font-size:11px;font-weight:800;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.card{background:white;border:1px solid #e1e7ee;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(11,32,59,.06);display:flex;flex-direction:column;min-width:0}
+.preview{height:210px;background:var(--navy);padding:0;display:block;position:relative;text-decoration:none;overflow:hidden}
+.preview img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center}
+.preview-label{display:none}
+.cardbody{padding:18px 18px 16px;display:flex;flex-direction:column;flex:1}.card h3{font-size:17px;margin:0 0 7px;color:var(--navy)}.card p{font-size:13px;line-height:1.55;color:var(--muted);margin:0 0 16px;flex:1}
+.cta{display:block;background:var(--teal);color:#062a3a;text-decoration:none;text-align:center;padding:12px 15px;border-radius:7px;font-size:13px;font-weight:800;transition:filter .2s}.cta:hover{filter:brightness(.94)}
+
+.featured{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:center;background:linear-gradient(125deg,#0b203b,#153657);color:#fff;border-radius:16px;padding:32px;margin:0 0 42px;box-shadow:0 12px 30px rgba(11,32,59,.12);overflow:hidden}
+.featured-kicker{color:#36d7c3;font-size:10px;font-weight:800;letter-spacing:1.8px;text-transform:uppercase;margin:0 0 12px}
+.featured h2{font-size:clamp(25px,3vw,36px);line-height:1.12;letter-spacing:-.9px;margin:0 0 12px;color:#fff}
+.featured-copy{color:#c8d5e4;font-size:14px;line-height:1.7;margin:0 0 20px;max-width:570px}
+.featured-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.featured-cta{display:inline-block;background:var(--teal);color:#062a3a;text-decoration:none;text-align:center;padding:13px 19px;border-radius:7px;font-size:13px;font-weight:800}
+.featured-note{font-size:11px;color:#aebfd2}
+.featured-panel{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:12px;padding:20px;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.featured-stat{background:rgba(255,255,255,.06);border-radius:9px;padding:15px;min-height:84px}
+.featured-stat strong{display:block;color:#fff;font-size:14px;margin-bottom:6px}
+.featured-stat span{color:#b9c9da;font-size:11px;line-height:1.45}
+@media(max-width:700px){.featured{grid-template-columns:1fr;padding:24px;gap:20px}.featured-panel{grid-template-columns:1fr 1fr}}
+.notice{margin-top:24px;background:white;border:1px solid #e4eaf0;border-left:4px solid var(--teal);border-radius:8px;padding:14px 17px;color:#64748b;font-size:12px;line-height:1.6}
+footer{background:var(--navy);color:#c4d0df;padding:22px max(24px,calc((100% - 1180px)/2));font-size:12px}footer strong{color:white}
+@media(max-width:850px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.section-head{align-items:start;flex-direction:column}}
+@media(max-width:560px){header{padding:24px 20px 42px}.hero{margin-top:40px}main{padding:32px 16px 40px}.grid{grid-template-columns:1fr}.preview{height:220px}.section-head h2{font-size:23px}}
+</style>
+</head>
+<body>
+<div class="topline">WEBSITE DESIGN CONCEPTS · DEMONSTRATION PROJECTS</div>
+<header>
+  <div class="header-row">
+    <a class="brand" href="https://www.versarange.com/" target="_blank" rel="noopener noreferrer" aria-label="Visit VersaRange Digital website">versa<span>range</span></a>
+    <a class="linkedin-cta" href="https://www.linkedin.com/in/hashirfarhan" target="_blank" rel="noopener noreferrer" aria-label="Connect with Hashir Farhan on LinkedIn">Connect on LinkedIn ↗</a>
+  </div>
+  <div class="hero">
+    <div class="eyebrow">UK estate agent website concepts</div>
+    <h1>Modern website concepts for estate agents.</h1>
+    <p>Explore six original demonstration concepts created to show how a property business could present its brand, homes and local expertise online.</p>
+  </div>
+</header>
+<main>
+
+  <section class="featured" aria-labelledby="featured-title">
+    <div>
+      <div class="featured-kicker">Featured UK demonstration website</div>
+      <h2 id="featured-title">Highfield &amp; Croft Residential</h2>
+      <p class="featured-copy">A considered residential property website concept for Guildford and Surrey. Explore the complete demonstration, including property search, selected homes, local area guides and buyer, seller and letting journeys.</p>
+      <div class="featured-actions">
+        <a class="featured-cta" href="https://highfield-croft-residential.vercel.app/#/" target="_blank" rel="noopener noreferrer">Explore Website Demo ↗</a>
+        <span class="featured-note">Fictional demonstration project · Built by VersaRange Digital</span>
+      </div>
+    </div>
+    <div class="featured-panel" aria-label="Highfield and Croft website sections">
+      <div class="featured-stat"><strong>Guildford &amp; Surrey</strong><span>Local property focus</span></div>
+      <div class="featured-stat"><strong>Selected homes</strong><span>Property listings and details</span></div>
+      <div class="featured-stat"><strong>Buy · Sell · Let</strong><span>Clear property journeys</span></div>
+      <div class="featured-stat"><strong>Local guides</strong><span>Guildford, Godalming and Cranleigh</span></div>
+    </div>
+  </section>
+  <div class="section-head">
+    <div><h2>Explore the concepts</h2><p>Choose a design below to open its full demonstration website.</p></div>
+    <div class="pill">Built by VersaRange Digital</div>
+  </div>
+  <div class="grid">
+    <article class="card">
+      <a class="preview" href="ashbourne-vale-premium-mockup%20(2).html" aria-label="Open Ashbourne and Vale demo"><img src="property-images/ashbourne-property.jpg" alt="Ashbourne &amp; Vale property photograph" loading="lazy"></a>
+      <div class="cardbody"><h3>Ashbourne &amp; Vale</h3><p>A refined, welcoming concept for a premium residential estate agency.</p><a class="cta" href="ashbourne-vale-premium-mockup%20(2).html">View Demo ↗</a></div>
+    </article>
+    <article class="card">
+      <a class="preview" href="District-and-Co.%20Mockup%205%20.html" aria-label="Open District and Co demo"><img src="property-images/district-property.jpg" alt="District &amp; Co. property photograph" loading="lazy"></a>
+      <div class="cardbody"><h3>District &amp; Co.</h3><p>A contemporary property concept with a neighbourhood-led approach.</p><a class="cta" href="District-and-Co.%20Mockup%205%20.html">View Demo ↗</a></div>
+    </article>
+    <article class="card">
+      <a class="preview" href="Halden-Row-Mockup.html" aria-label="Open Halden Row demo"><img src="property-images/halden-property.jpg" alt="Halden Row property photograph" loading="lazy"></a>
+      <div class="cardbody"><h3>Halden Row</h3><p>A polished concept designed to showcase homes and support enquiries.</p><a class="cta" href="Halden-Row-Mockup.html">View Demo ↗</a></div>
+    </article>
+    <article class="card">
+      <a class="preview" href="northline-property-co-final-mockup-%20(1).html" aria-label="Open Northline Property Co demo"><img src="property-images/northline-property.jpg" alt="Northline Property Co. property photograph" loading="lazy"></a>
+      <div class="cardbody"><h3>Northline Property Co.</h3><p>A crisp, modern concept for an ambitious property brand.</p><a class="cta" href="northline-property-co-final-mockup-%20(1).html">View Demo ↗</a></div>
+    </article>
+    <article class="card">
+      <a class="preview" href="Westmere-Property%20Co.%20Mockup%20(2).html" aria-label="Open Westmere Property Co demo"><img src="property-images/westmere-property.jpg" alt="Westmere Property Co. property photograph" loading="lazy"></a>
+      <div class="cardbody"><h3>Westmere Property Co.</h3><p>A considered, editorial-style concept for residential property.</p><a class="cta" href="Westmere-Property%20Co.%20Mockup%20(2).html">View Demo ↗</a></div>
+    </article>
+    <article class="card">
+      <a class="preview" href="rivermere-property-group.html" aria-label="Open Rivermere Property Group demo"><img src="property-images/rivermere-property.jpg" alt="Rivermere Property Group property photograph" loading="lazy"></a>
+      <div class="cardbody"><h3>Rivermere Property Group</h3><p>A premium, dark editorial concept for a London and Home Counties estate agency.</p><a class="cta" href="rivermere-property-group.html">View Demo ↗</a></div>
+    </article>
+  </div>
+  <div class="notice"><strong>Demonstration notice:</strong> These are fictional agency concepts and sample property content, created for website design demonstration. They are not presented as live client projects.</div>
+</main>
+<footer><strong>VersaRange Digital</strong> · Custom-built websites for UK businesses</footer>
+</body>
+</html>
